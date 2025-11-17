@@ -1,0 +1,84 @@
+Metadata-Version: 2.4
+Name: lsaids
+Version: 1.0.0
+Summary: Linux Security Audit & Intrusion Detection Suite - Defense-grade security tool
+Home-page: https://github.com/yourusername/lsaids
+Author: [Your Name]
+Author-email: your.email@example.com
+Keywords: security audit compliance stig nist linux defense intrusion-detection
+Requires-Python: >=3.7
+Description-Content-Type: text/markdown
+Requires-Dist: colorama>=0.4.6
+Requires-Dist: tabulate>=0.9.0
+Requires-Dist: psutil>=5.9.0
+Requires-Dist: python-dateutil>=2.8.2
+Requires-Dist: PyYAML>=6.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: pytest-cov>=4.0.0; extra == "dev"
+Requires-Dist: black>=22.0.0; extra == "dev"
+Requires-Dist: flake8>=5.0.0; extra == "dev"
+Requires-Dist: mypy>=0.990; extra == "dev"
+Dynamic: author
+Dynamic: author-email
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: keywords
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# LSAIDS - Linux Security Audit & Intrusion Detection Suite
+
+[![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/yourusername/lsaids)
+[![Python](https://img.shields.io/badge/python-3.7%2B-blue.svg)](https://www.python.org/)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Security](https://img.shields.io/badge/security-defense--grade-red.svg)](https://github.com/yourusername/lsaids)
+
+A comprehensive, defense-grade security auditing and intrusion detection tool designed for Linux systems. Built with compliance frameworks (STIG, NIST 800-53, CIS) in mind, perfect for defense contractors and high-security environments.
+
+## 🎯 Key Features
+
+### Security Auditing
+- **Comprehensive System Scanning**: Automated security configuration assessment
+- **STIG Compliance Checking**: Validates against Security Technical Implementation Guides
+- **NIST 800-53 Controls**: Maps findings to NIST security controls
+- **CIS Benchmark Validation**: Checks against Center for Internet Security standards
+
+### Intrusion Detection
+- **Real-time Process Monitoring**: Detects suspicious processes and behaviors
+- **Network Anomaly Detection**: Identifies unusual network connections
+- **File Integrity Monitoring**: Tracks changes to critical system files
+- **Port Scanning Detection**: Alerts on unauthorized port scanning attempts
+
+### Reporting & Compliance
+- **Multi-format Reports**: JSON, HTML, and plaintext output
+- **Executive Summaries**: High-level findings for management
+- **Technical Details**: In-depth analysis for security teams
+- **Compliance Mapping**: Direct references to compliance requirements
+
+## 📋 Prerequisites
+
+- Linux-based operating system (Ubuntu, RHEL, CentOS, Debian)
+- Python 3.7 or higher
+- Root/sudo access for full functionality
+- 2GB RAM minimum
+- 500MB disk space
+
+## 🚀 Quick Start
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/yourusername/lsaids.git
+cd lsaids
+
+# Run the installation script
+chmod +x scripts/install.sh
+./scripts/install.sh
+
+# Activate virtual environment
+source venv/bin/activate

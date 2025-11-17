@@ -1,0 +1,9 @@
+README.md
+setup.py
+src/lsaids.egg-info/PKG-INFO
+src/lsaids.egg-info/SOURCES.txt
+src/lsaids.egg-info/dependency_links.txt
+src/lsaids.egg-info/entry_points.txt
+src/lsaids.egg-info/not-zip-safe
+src/lsaids.egg-info/requires.txt
+src/lsaids.egg-info/top_level.txt
